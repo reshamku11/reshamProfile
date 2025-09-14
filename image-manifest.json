@@ -1,0 +1,89 @@
+{
+  "generated": "2025-09-13T08:56:15.983Z",
+  "images": {
+    "profile": [
+      {
+        "filename": "profile-photo.jpg",
+        "size": 23042,
+        "sizeKB": "22.50",
+        "path": "/images/profile/profile-photo.jpg"
+      }
+    ],
+    "projects": [
+      {
+        "filename": "api-gateway.jpg",
+        "size": 67846,
+        "sizeKB": "66.26",
+        "path": "/images/projects/api-gateway.jpg"
+      },
+      {
+        "filename": "digital-health.jpg",
+        "size": 38288,
+        "sizeKB": "37.39",
+        "path": "/images/projects/digital-health.jpg"
+      },
+      {
+        "filename": "ecommerce-platform.jpg",
+        "size": 41325,
+        "sizeKB": "40.36",
+        "path": "/images/projects/ecommerce-platform.jpg"
+      },
+      {
+        "filename": "network-management.jpg",
+        "size": 67846,
+        "sizeKB": "66.26",
+        "path": "/images/projects/network-management.jpg"
+      },
+      {
+        "filename": "nft-exchange.jpg",
+        "size": 47498,
+        "sizeKB": "46.38",
+        "path": "/images/projects/nft-exchange.jpg"
+      },
+      {
+        "filename": "smart-charger.jpg",
+        "size": 51542,
+        "sizeKB": "50.33",
+        "path": "/images/projects/smart-charger.jpg"
+      },
+      {
+        "filename": "task-management.jpg",
+        "size": 35490,
+        "sizeKB": "34.66",
+        "path": "/images/projects/task-management.jpg"
+      },
+      {
+        "filename": "transport-management.jpg",
+        "size": 48089,
+        "sizeKB": "46.96",
+        "path": "/images/projects/transport-management.jpg"
+      }
+    ],
+    "icons": [
+      {
+        "filename": "android-chrome-192x192.png",
+        "size": 15759,
+        "sizeKB": "15.39",
+        "path": "/images/icons/android-chrome-192x192.png"
+      },
+      {
+        "filename": "android-chrome-512x512.png",
+        "size": 88922,
+        "sizeKB": "86.84",
+        "path": "/images/icons/android-chrome-512x512.png"
+      },
+      {
+        "filename": "apple-touch-icon.png",
+        "size": 14452,
+        "sizeKB": "14.11",
+        "path": "/images/icons/apple-touch-icon.png"
+      },
+      {
+        "filename": "favicon.ico",
+        "size": 3839,
+        "sizeKB": "3.75",
+        "path": "/images/icons/favicon.ico"
+      }
+    ]
+  }
+}
